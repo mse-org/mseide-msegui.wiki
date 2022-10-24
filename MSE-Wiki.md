@@ -8,7 +8,7 @@ Welcome to the MSEide-MSEgui wiki!
 
 [Reference 2.](https://www.msegui.net/doc/fpdoc/)
 
-[Reference 3](https://wiki.lazarus.freepascal.org/Reference:_MSEgui)
+[Reference 3.](https://wiki.lazarus.freepascal.org/Reference:_MSEgui)
 
 [Projects using MSEgui.](https://wiki.lazarus.freepascal.org/Projects_using_MSEgui)
 
