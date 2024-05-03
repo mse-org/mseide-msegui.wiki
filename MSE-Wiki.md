@@ -14,6 +14,6 @@ Welcome to the MSEide-MSEgui wiki!
 
 [How to.](https://wiki.lazarus.freepascal.org/MSEide_MSEgui_Howto)
 
-[Biography of Martin](https://sites.google.com/view/martin-schreiber-biography/)
+[Biography of Martin.](https://sites.google.com/view/martin-schreiber-biography/)
 
-[Biography of Martin (video in Russian)](https://www.youtube.com/watch?v=Y0Q9678wYt4)
+[Biography of Martin (video in Russian).](https://www.youtube.com/watch?v=Y0Q9678wYt4)
