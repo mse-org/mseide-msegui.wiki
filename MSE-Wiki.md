@@ -13,3 +13,7 @@ Welcome to the MSEide-MSEgui wiki!
 [Projects using MSEgui.](https://wiki.lazarus.freepascal.org/Projects_using_MSEgui)
 
 [How to.](https://wiki.lazarus.freepascal.org/MSEide_MSEgui_Howto)
+
+[Biography of Martin](https://sites.google.com/view/martin-sc ... biographie/)
+
+[Biography of Martin (video in Russian)](https://www.youtube.com/watch?v=Y0Q9678wYt4)
