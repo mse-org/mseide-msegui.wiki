@@ -10,6 +10,8 @@ Welcome to the MSEide-MSEgui wiki!
 
 [Reference 3.](https://wiki.lazarus.freepascal.org/Reference:_MSEgui)
 
+[Simple examples.](https://codeberg.org/rchastain/msegui-examples)
+
 [Projects using MSEgui.](https://wiki.lazarus.freepascal.org/Projects_using_MSEgui)
 
 [How to.](https://wiki.lazarus.freepascal.org/MSEide_MSEgui_Howto)
